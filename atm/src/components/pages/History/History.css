@@ -1,0 +1,36 @@
+.history-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.history-title {
+  font-size: 1.8rem;
+  color: #0e1748;
+  margin-bottom: 15px;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px auto;
+  max-width: 700px;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.history-table th, .history-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.history-table th {
+  background: #f4f4f4;
+}
+
+.deposit-row {
+  background-color: #e7f7e7;
+}
+
+.withdrawal-row {
+  background-color: #fde8e8;
+}
